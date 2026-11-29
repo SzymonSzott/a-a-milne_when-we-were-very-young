@@ -133,3 +133,7 @@ footer{
 [epub|type~="z3998:poem"] section + p{
         margin-top: 1em;
 }
+
+strong strong{
+	font-weight: bold;
+}
