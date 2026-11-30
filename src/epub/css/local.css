@@ -128,7 +128,7 @@ footer{
 /* End stanza header */
 
 [epub|type~="z3998:poem"] section + p{
-        margin-top: 1em;
+	margin-top: 1em;
 }
 
 strong strong{
