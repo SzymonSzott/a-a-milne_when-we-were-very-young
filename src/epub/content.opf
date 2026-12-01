@@ -39,9 +39,9 @@
 		<meta id="collection-1" property="belongs-to-collection">Winnie-the-Pooh</meta>
 		<meta property="collection-type" refines="#collection-1">series</meta>
 		<meta property="group-position" refines="#collection-1">1</meta>
-		<meta property="schema:abstract">ABSTRACT</meta>
+		<meta property="schema:abstract">A collection of children’s poems dedicated to and prominently featuring the author’s son.</meta>
 		<dc:description>
-			DESCRIPTION
+			&lt;p&gt;This collection of children’s poems by &lt;a href="https://standardebooks.org/ebooks/a-a-milne"&gt;A. A. Milne&lt;/a&gt;, published in 1924, is both dedicated to and inspired by his only child, Christopher Robin. Christopher Robin is often the main subject (or even the narrator) of poems depicting the life of a very young boy. Other topics include observations of nature and tales of personified animals. Of the forty-four poems, the most historically significant is “Teddy Bear,” which is the first work to feature Winnie-the-Pooh, Christopher Robin’s toy, originally named Mr. Edward Bear. For this reason, &lt;i&gt;When We Were Very Young&lt;/i&gt; is considered the first item in the &lt;i&gt;&lt;a href="https://standardebooks.org/collections/winnie-the-pooh"&gt;Winnie-the-Pooh series&lt;/a&gt;&lt;/i&gt;.&lt;/p&gt;
 		</dc:description>
 		<dc:language>en-GB</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/70271</dc:source>
